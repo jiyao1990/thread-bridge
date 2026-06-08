@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thread Bridge"
+  short_description: "Create concise repo thread handoff and resume guidance"
+  default_prompt: "Use $thread-bridge to create or resume a path-driven repo thread bridge with doc read and update rules."
