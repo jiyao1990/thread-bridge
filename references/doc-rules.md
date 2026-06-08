@@ -1,6 +1,6 @@
 # Doc Rules
 
-Use these labels for docs mentioned in a bridge note.
+Use these labels for repo-local docs mentioned in a bridge note.
 
 ## `先读`
 
@@ -37,7 +37,8 @@ Examples:
 
 ## Reading Discipline
 
-- Do not sweep all of `Assets/Docs`.
-- Read only the docs explicitly listed in the bridge note, or docs the user directly asked about.
+- Do not sweep all repo docs.
+- Determine relevant docs from the current repository structure, the bridge note, and the task itself.
+- Read only the docs explicitly listed in the bridge note, docs the user directly asked about, or docs you have determined are truly necessary for this repository.
 - If no doc is listed, start from code.
 - When continuing a module, docs are supplementary context. They are not the starting source of truth unless the bridge note explicitly marks them `先读`.

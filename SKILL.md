@@ -1,6 +1,6 @@
 ---
 name: thread-bridge
-description: Use when the user wants to hand off work between threads in a repo at the module level, continue from a previous thread, create concise project-local bridge notes about scope and path ownership, decide which docs under Assets/Docs to read or update, or enforce that code is the source of truth when docs may be stale. Especially useful when the user asks for thread handoff, context carry-over, module scope, path ownership, related doc locations, or doc update rules.
+description: Use when the user wants to hand off work between threads in a repo at the module level, continue from a previous thread, create concise project-local bridge notes about scope and path ownership, decide which repo-local docs are relevant to read or update, or enforce that code is the source of truth when docs may be stale. Especially useful when the user asks for thread handoff, context carry-over, module scope, path ownership, related doc locations, or doc update rules.
 ---
 
 # Thread Bridge
@@ -29,7 +29,7 @@ Use one of two modes:
 
 1. The bridge note must name the primary paths explicitly. A handoff without concrete paths is incomplete.
 2. Prefer constraints over background. Capture module scope, exclusions, and continuation rules before narrative.
-3. Do not broadly scan `Assets/Docs`. Read only docs explicitly named in the bridge note or directly required by the task.
+3. Do not broadly scan repo docs. Identify relevant repo-local docs based on the current repository structure, the bridge note, and the task at hand.
 4. If docs conflict with code, treat code as the source of truth.
 5. Update docs only when the conflict or behavior change is confirmed, and only for docs that correspond to the changed code.
 6. If the user says "先读" or "不用给我总结", internalize the owned paths first and wait for the concrete task.
@@ -43,7 +43,7 @@ Use one of two modes:
 1. Create a concise bridge note using [bridge-template.md](references/bridge-template.md).
 2. Fill in `Module Scope`, `Primary Paths`, `Thread Confirmations`, `Out of Scope`, `Relevant Docs`, `Code-over-Doc Rules`, and `Continue Rule` before anything else.
 3. Keep background short. Do not paste long reasoning, git hygiene notes, or transcript-like history.
-4. If docs are relevant, classify each one using [doc-rules.md](references/doc-rules.md):
+4. If docs are relevant, first determine which repo-local docs actually matter in this repository, then classify each one using [doc-rules.md](references/doc-rules.md):
    - `先读`
    - `有疑问再读`
    - `改完后同步`
@@ -63,5 +63,5 @@ In short:
 ## References
 
 - [bridge-template.md](references/bridge-template.md): concise handoff format
-- [doc-rules.md](references/doc-rules.md): when to read and update `Assets/Docs`
+- [doc-rules.md](references/doc-rules.md): how to decide which repo-local docs matter and when to read or update them
 - [resume-order.md](references/resume-order.md): exact resume order for a new thread

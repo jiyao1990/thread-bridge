@@ -6,7 +6,7 @@ It helps a thread leave behind:
 - module scope
 - primary paths and entry files
 - confirmed constraints
-- related docs and when to read them
+- related repo-local docs and when to read them
 - code-over-doc rules
 - continuation guidance for later threads
 
@@ -36,7 +36,7 @@ Use this skill when you want to:
 - continue work from a previous Codex thread
 - leave a concise bridge note for another thread
 - define module boundaries before deeper work
-- decide which docs under `Assets/Docs` are relevant
+- decide which repo-local docs are relevant in the current repository
 - enforce that code is the source of truth when docs may be stale
 
 ## Install
@@ -99,6 +99,7 @@ Examples of requests that should trigger this skill:
 - Prefer primary paths over a recent diff list.
 - Only include thread-confirmed context.
 - Do not treat `git status` as handoff content.
-- Read repo docs only when the bridge note says they matter.
+- Do not assume a fixed docs directory; determine relevant repo-local docs from the current repository, the bridge note, and the task.
+- Read repo docs only when they truly matter to the current repository context.
 - If docs conflict with code, use code as the source of truth.
 - Update docs only after the conflict or behavior change is confirmed.
